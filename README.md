@@ -19,7 +19,7 @@ Enterprise-grade Java client for NexaDB with full Spring Boot support.
 
 ```xml
 <dependency>
-    <groupId>com.nexadb</groupId>
+    <groupId>io.nexadb</groupId>
     <artifactId>nexadb-java-client</artifactId>
     <version>2.3.0</version>
 </dependency>
@@ -28,7 +28,7 @@ Enterprise-grade Java client for NexaDB with full Spring Boot support.
 ### Gradle
 
 ```gradle
-implementation 'com.nexadb:nexadb-java-client:2.3.0'
+implementation 'io.nexadb:nexadb-java-client:2.3.0'
 ```
 
 ## Quick Start
@@ -77,7 +77,7 @@ public class Example {
 
 ```xml
 <dependency>
-    <groupId>com.nexadb</groupId>
+    <groupId>io.nexadb</groupId>
     <artifactId>nexadb-java-client</artifactId>
     <version>2.3.0</version>
 </dependency>
